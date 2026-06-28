@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio — BSIT graduate with experience in full-stack web development, front-end development, and graphic design." />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== TAB NAVIGATION ========== -->
+  <nav id="main-nav" class="main-nav" role="navigation" aria-label="Portfolio sections">
+    <ul class="nav-tabs" role="tablist">
+      <li role="presentation">
+        <button class="tab-btn" id="tab-presentation" data-target="presentation" role="tab" aria-selected="false">
+          Portfolio
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn active" id="tab-about" data-target="about" role="tab" aria-selected="true">
+          About Me
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn" id="tab-education" data-target="education" role="tab" aria-selected="false">
+          Education
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn" id="tab-certifications" data-target="certifications" role="tab" aria-selected="false">
+          Certifications
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn" id="tab-experience" data-target="experience" role="tab" aria-selected="false">
+          Experience
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn" id="tab-portfolio" data-target="portfolio" role="tab" aria-selected="false">
+          Projects
+        </button>
+      </li>
+      <li role="presentation">
+        <button class="tab-btn" id="tab-skills" data-target="skills" role="tab" aria-selected="false">
+          Personal Skills
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ========== MAIN CONTENT AREA ========== -->
+  <main class="content-area">
+
+    <!-- ── PERSONAL PRESENTATION ── -->
+    <section id="section-presentation" class="tab-panel" role="tabpanel" aria-labelledby="tab-presentation">
+      <div class="panel-inner presentation-layout">
+        <div class="presentation-text">
+          <p class="greeting">Hello, I'm</p>
+          <h1 class="big-name">Alyssa Danielle L. Teofilo</h1>
+          <h2 class="big-role">Fresh Graduate</h2>
+          <div class="presentation-socials">
+            <div class="tooltip-container">
+              <button class="icon-link" id="social-phone" aria-label="Phone" data-value="09924908593">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </button>
+              <span class="tooltip-popup">0992 490 8593 <span class="tooltip-sub">Click to copy</span></span>
+            </div>
+            <div class="tooltip-container">
+              <button class="icon-link" id="social-email" aria-label="Email" data-value="alyssadanielleteofilo009@gmail.com">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </button>
+              <span class="tooltip-popup">alyssadanielleteofilo009@gmail.com <span class="tooltip-sub">Click to copy</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ME ── -->
+    <section id="section-about" class="tab-panel active" role="tabpanel" aria-labelledby="tab-about">
+      <div class="panel-inner about-layout">
+        <div class="about-text">
+          <h1 class="section-heading">About Me</h1>
+          <p class="about-body">
+            Recent Bachelor of Science in Information Technology graduate with
+            experience in full-stack web development, front-end development, graphic
+            layout design, and system documentation through academic projects and
+            internship. Passionate about building user-friendly applications and creating
+            visually engaging digital and print materials.
+          </p>
+          <div class="about-details">
+            <div class="detail-row">
+              <span class="detail-label">Name:</span>
+              <span class="detail-value">Alyssa Danielle L. Teofilo</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Degree:</span>
+              <span class="detail-value">BS Information Technology</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Email:</span>
+              <span class="detail-value">alyssadanielleteofilo009@gmail.com</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Phone:</span>
+              <span class="detail-value">0992 490 8593</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Location:</span>
+              <span class="detail-value">Valencia City,Bukidnon, Philippines</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label">Available:</span>
+              <span class="detail-value available">Open to Opportunities</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-photo">
+          <div class="photo-frame" id="photo-frame-about">
+            <img src="pics/TEOFILO, ALYSSA DANIELLE L..jpg" alt="Alyssa Danielle L. Teofilo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section id="section-education" class="tab-panel" role="tabpanel" aria-labelledby="tab-education">
+      <div class="panel-inner">
+        <h1 class="section-heading">Education</h1>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2016 – 2020</span>
+              <h3 class="timeline-title">Valencia National Highschool</h3>
+              <p class="timeline-place">Highschool</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2020 – 2022</span>
+              <h3 class="timeline-title">STI</h3>
+              <p class="timeline-place">Senior Highschool TVL Strand</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2022-2026</span>
+              <h3 class="timeline-title">Central Mindanao University</h3>
+              <p class="timeline-place">Bachelor of Science in Information Technology</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CERTIFICATIONS ── -->
+    <section id="section-certifications" class="tab-panel" role="tabpanel" aria-labelledby="tab-certifications">
+      <div class="panel-inner">
+        <h1 class="section-heading">Certifications</h1>
+        <div class="cert-grid">
+
+          <div class="cert-card">
+            <div class="cert-image-wrap">
+              <img class="cert-image" src="pics/tesda.png" alt="Introduction to Visual Graphic Design" onerror="this.parentElement.classList.add('cert-no-img')" />
+              <div class="cert-placeholder-text">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+            </div>
+            <div class="cert-card-body">
+              <h3 class="cert-title">Introduction to Visual Graphic Design</h3>
+              <p class="cert-desc">Certificate of completion for the Introduction to Visual Graphic Design course.</p>
+              <button class="cert-link" data-cert-img="pics/tesda.png" data-cert-title="Introduction to Visual Graphic Design">View Certificate →</button>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-image-wrap">
+              <img class="cert-image" src="pics/tech.jpg" alt="Certificate" onerror="this.parentElement.classList.add('cert-no-img')" />
+              <div class="cert-placeholder-text">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+            </div>
+            <div class="cert-card-body">
+
+              <h3 class="cert-title">TechXhibit</h3>
+              <p class="cert-desc">A two-day competition that showcases student innovation and creativity in various categories such as robotics, coding, and gadget design.</p>
+              <button class="cert-link" data-cert-img="pics/tech.jpg" data-cert-title="TechXhibit">View Certificate →</button>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-image-wrap">
+              <img class="cert-image" src="pics/arci.jpg" alt="Certificate" onerror="this.parentElement.classList.add('cert-no-img')" />
+              <div class="cert-placeholder-text">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+            </div>
+            <div class="cert-card-body">
+              <h3 class="cert-title">Technopreneurship: From Vision to Venture</h3>
+              <p class="cert-desc">Awarded for participating in a technopreneurship event covering innovation, entrepreneurship, and the development of technology-based business ideas.</p>
+              <button class="cert-link" data-cert-img="pics/arci.jpg" data-cert-title="Technopreneurship: From Vision to Venture">View Certificate →</button>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-image-wrap">
+              <img class="cert-image" src="pics/fillpass.jpg" alt="Certificate" onerror="this.parentElement.classList.add('cert-no-img')" />
+              <div class="cert-placeholder-text">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+            </div>
+            <div class="cert-card-body">
+              <h3 class="cert-title">Blockchain and Web3 Info Session</h3>
+              <p class="cert-desc">Avalanche University Connect Program, DEVCON Bukidnon, Davao DeFi, and CMU College of Information Sciences and Computing Student Council</p>
+              <button class="cert-link" data-cert-img="pics/fillpass.jpg" data-cert-title="Blockchain and Web3 Info Session">View Certificate →</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ── WORK EXPERIENCE ── -->
+    <section id="section-experience" class="tab-panel" role="tabpanel" aria-labelledby="tab-experience">
+      <div class="panel-inner">
+        <h1 class="section-heading">Experience</h1>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">February - June 2026</span>
+              <h3 class="timeline-title">LGU Malaybalay Tourism Office</h3>
+              <p class="timeline-place">Intern</p>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECT PORTFOLIO ── -->
+    <section id="section-portfolio" class="tab-panel" role="tabpanel" aria-labelledby="tab-portfolio">
+      <div class="panel-inner">
+        <h1 class="section-heading">Project Portfolio</h1>
+        <div class="portfolio-grid">
+
+          <!-- Project 1 -->
+          <article class="portfolio-card" id="project-card-1">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Project One -->
+                  <img src="pics/ex1.png" class="portfolio-slide" alt="Project One Slide 1">
+                  <img src="pics/ex2.png" class="portfolio-slide" alt="Project One Slide 2">
+                  <img src="pics/ex3.png" class="portfolio-slide" alt="Project One Slide 3">
+                  <img src="pics/ex4.png" class="portfolio-slide" alt="Project One Slide 4">
+                  <img src="pics/ex5.png" class="portfolio-slide" alt="Project One Slide 5">
+                  <img src="pics/ex6.png" class="portfolio-slide" alt="Project One Slide 6">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <div class="portfolio-tags">
+                <span class="ptag">Dart</span><span class="ptag">Flutter</span><span class="ptag">Firebase</span><span class="ptag">Capstone</span>
+              </div>
+              <h3 class="portfolio-title">CMU Faculty Availability and Appointment System (CMU-FAS)</h3>
+              <p class="portfolio-desc">A web-based appointment scheduling system developed to simplify faculty consultations by allowing students to book appointments, view faculty availability, and reserve rooms. The system also provides role-based access for students, faculty, registrars, and administrators.</p>
+            </div>
+          </article>
+
+          <!--project 2 -->
+          <article class="portfolio-card" id="project-card-2">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Project Two -->
+                  <img src="pics/citosis.png" class="portfolio-slide" alt="Project Two Slide 1">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <div class="portfolio-tags">
+                <span class="ptag">Internship</span>
+              </div>
+              <h3 class="portfolio-title">CITOSIS – Tourism Office System</h3>
+              <p class="portfolio-desc">A web-based tourism management system designed to streamline tourism office operations through destination management, visitor tracking, staff account management, dashboards, and recovery tools for efficient data handling.</p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-card" id="project-card-3">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Project Three -->
+                  <img src="pics/ex7.png" class="portfolio-slide" alt="Project Three Slide 1">
+                  <img src="pics/ex8.png" class="portfolio-slide" alt="Project Three Slide 2">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <div class="portfolio-tags">
+                <span class="ptag">PHP</span><span class="ptag">Navicat</span><span class="ptag">Bootstrap</span>
+              </div>
+              <h3 class="portfolio-title">E-Commerce Web Application</h3>
+              <p class="portfolio-desc">A PHP-based web application that enables users to browse products, view product information, and manage items in a shopping cart, providing a responsive and user-friendly online shopping experience.</p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="portfolio-card" id="project-card-4">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Graphic Design Work -->
+                  <img src="pics/flashnote.png" class="portfolio-slide" alt="Design Slide 1">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <h3 class="portfolio-title">FlashNote – Study Companion Application</h3>
+              <p class="portfolio-desc">A mobile application that helps students improve their learning by allowing them to create, organize, and review digital flashcards and notes for efficient study and exam preparation.</p>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="portfolio-card" id="project-card-5">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Graphic Design Work -->
+                  <img src="pics/5.png" class="portfolio-slide" alt="Design Slide 1">
+                  <img src="pics/1.png" class="portfolio-slide" alt="Design Slide 2">
+                  <img src="pics/2.png" class="portfolio-slide" alt="Design Slide 3">
+                  <img src="pics/3.png" class="portfolio-slide" alt="Design Slide 4">
+                  <img src="pics/4.png" class="portfolio-slide" alt="Design Slide 5">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <div class="portfolio-tags">
+                <span class="ptag">Figma</span>
+              </div>
+              <h3 class="portfolio-title">SkillTradeX – AI-Driven Skill Exchange Platform (UI Prototype)</h3>
+              <p class="portfolio-desc">A high-fidelity mobile application prototype that promotes skill-sharing by allowing users to exchange expertise instead of money. The interface was designed to provide an intuitive and engaging user experience for freelancers, students, and professionals.</p>
+              <a href="https://www.figma.com/proto/XPTeLP2lqbRNoLt8l5KAlh/SkillTradeX-Application?node-id=177-282&starting-point-node-id=224%3A3302&t=fG6eZZl3y9Nkopqo-1">Click Here to Visit Example</a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="portfolio-card" id="project-card-6">
+            <div class="portfolio-card-img">
+              <div class="portfolio-slider">
+                <div class="portfolio-slides">
+                  <!-- Add as many images as you like for Graphic Design Work -->
+                  <img src="pics/prelim.png" class="portfolio-slide" alt="Design Slide 1">
+                  <img src="pics/nametag2.jpg" class="portfolio-slide" alt="Design Slide 2">
+                  <img src="pics/coronation.JPG" class="portfolio-slide" alt="Design Slide 3">
+                  <img src="pics/nametag.jpg" class="portfolio-slide" alt="Design Slide 4">
+                  <img src="pics/ticket.jpg" class="portfolio-slide" alt="Design Slide 5">
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next image">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+                <div class="slider-dots"></div>
+                <div class="portfolio-img-placeholder">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 4-4 5 5"/><circle cx="7.5" cy="13.5" r="1.5"/></svg>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-card-body">
+              <div class="portfolio-tags">
+                <span class="ptag">Canva</span><span class="ptag">Internship</span>
+              </div>
+              <h3 class="portfolio-title">Event Branding and Graphic Design</h3>
+              <p class="portfolio-desc">A collection of digital and print publication materials created for institutional events, including social media posts, invitations, program flows, judges' name tags, and event tickets. The designs were developed to maintain consistent branding and effectively communicate event information.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PERSONAL SKILLS ── -->
+    <section id="section-skills" class="tab-panel" role="tabpanel" aria-labelledby="tab-skills">
+      <div class="panel-inner">
+        <h1 class="section-heading">Personal Skills</h1>
+        <div class="skills-columns">
+
+          <div class="skills-col">
+            <h3 class="skills-cat">Technical Skills</h3>
+            <div class="skill-bars">
+
+        <!-- Programming Languages -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-bullet"></span>Programming Languages
+          </h3>
+          <div class="skill-icons-row">
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="#e34f26" d="M71.2 460.3L36 0h440l-35.2 460.3L256 512z"/><path fill="#ef652a" d="M256 472.4l148.3-41.2 34.8-382.7H256z"/><path fill="#ebebeb" d="M256 208H181l-5.2-58.4H256V94H119.5l15.6 172.4H256z"/><path fill="#fff" d="M256 208h70.3l-7.1 73.1-63.2 16.9v59l116.2-31.9 9.2-98.1 3-29 9-47.5H256z"/><path fill="#ebebeb" d="M256 357l-63.2-16.9-4-45H132.7l7.1 82.2 116.2 31.9z"/><path fill="#fff" d="M256 94v55.6h135.6l-3-28.1-9.1-27.5z"/></svg>
+              <span>HTML</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="#1572B6" d="M71.2 460.3L36 0h220v512z"/><path fill="#33A9DC" d="M256 512V0h220l-35.2 460.3z"/><path fill="#ebebeb" d="M256 207.8h-74.8l-5.4-58.4H256V93H116l16.1 170.8H256z"/><path fill="#fff" d="M256 207.8h80.7l-7.6 84.1-73.1 20.3v59.7l130.7-36.2 19.3-211.9H256z"/><path fill="#ebebeb" d="M256 372.4v-59.7L183 292.4l-4.7-53.1h-56.1l9.6 109.1z"/><path fill="#fff" d="M256 93v56.4h130.7l-5.3 58.4H256v56.4h86l-8.1 90-77.9 21.6v-56.4z"/></svg>
+              <span>CSS</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" fill="#f7df1e"/><text x="64" y="82" font-family="'Outfit', 'Inter', sans-serif" font-weight="900" font-size="52" fill="#000" text-anchor="middle">JS</text></svg>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><ellipse cx="64" cy="64" rx="58" ry="34" fill="#777bb4" stroke="#525687" stroke-width="2"/><text x="62" y="74" font-family="'Impact', 'Arial Black', sans-serif" font-size="34" font-weight="bold" font-style="italic" fill="#000" stroke="#fff" stroke-width="2" stroke-linejoin="round" text-anchor="middle" letter-spacing="-1">php</text></svg>
+              <span>PHP</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#ea2d2e" d="M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.871 3.351-24.439 10.47-55.308-.607-36.113-5.969zm-2.988-13.665s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z"/><path fill="#0074bd" d="M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.792 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z"/><path fill="#0074bd" d="M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.094.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.953-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM49.912 70.294s-22.686 5.389-8.033 7.348c6.188.828 18.518.638 30.011-.326 9.39-.789 18.813-2.474 18.813-2.474s-3.308 1.419-5.704 3.053c-23.042 6.061-67.544 3.238-54.731-2.958 10.832-5.239 19.644-4.643 19.644-4.643zm40.697 22.747c23.421-12.167 12.591-23.86 5.032-22.285-1.848.385-2.677.72-2.677.72s.688-1.079 2-1.543c14.953-5.255 26.451 15.503-4.823 23.725 0-.002.359-.327.468-.617z"/><path fill="#ea2d2e" d="M76.491 1.587S89.459 14.563 64.188 34.51c-20.266 16.006-4.621 25.13-.007 35.559-11.831-10.673-20.509-20.07-14.688-28.815C58.041 28.42 81.722 22.195 76.491 1.587z"/><path fill="#0074bd" d="M52.214 126.021c22.476 1.437 57-.8 57.817-11.436 0 0-1.571 4.032-18.577 7.231-19.186 3.612-42.854 3.191-56.887.874 0 .001 2.875 2.381 17.647 3.331z"/></svg>
+              <span>Java</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#01579b" d="M85.6 90.5L95.6 80.5V43L43 4.4l42.6 86.1z"/><path fill="#00e5ff" d="M43 4.4L4.4 43l47.5 47.5h33.8L43 4.4z"/><path fill="#00b4ab" d="M43 4.4l37.6 37.6-37.6 37.6L5.4 42 43 4.4z"/></svg>
+              <span>Dart</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-bullet"></span>Frameworks
+          </h3>
+          <div class="skill-icons-row">
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#3fbef8" d="M12.3 64.2L76.3 0h39.4L27.9 88.2z"/><path fill="#3fbef8" d="M76.3 128h39.4L81.6 93.9l34.1-34.8H76.3L42.2 93.9z"/><path fill="#075b9e" d="M81.6 93.9l-20-20-19.4 19.9 19.4 20.2z"/></svg>
+              <span>Flutter</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><text x="64" y="90" font-family="'Outfit', 'Inter', 'Segoe UI', sans-serif" font-weight="900" font-size="80" fill="#7952b3" text-anchor="middle">{B}</text></svg>
+              <span>Bootstrap</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-bullet"></span>Tools
+          </h3>
+          <div class="skill-icons-row">
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#007acc" d="M117.2 19.3L86.5.9c-2.3-1.3-5.2-.6-6.7 1.5L42.5 48.7 18.1 31c-2-1.4-4.8-.9-6.2 1.2L1.6 47c-1.3 2-.9 4.8 1.1 6.2l19 13.8L2.7 80.9c-2 1.4-2.4 4.2-1.1 6.2l10.3 14.8c1.4 2 4.2 2.5 6.2 1.2l24.4-17.7 37.3 46.3c1.5 2.1 4.4 2.8 6.7 1.5l30.7-18.4c2.3-1.4 3.2-4.3 2.1-6.7l-15.6-44.5 15.6-44.5c1.1-2.4.2-5.3-2.1-6.7zM92.2 97.4L54.7 64l37.5-33.4v66.8z"/></svg>
+              <span>Visual Studio Code</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 57"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1119 0 9.5 9.5 0 01-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 019.5 38H19v9.5a9.5 9.5 0 01-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 000-19H19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 019.5 0H19v19H9.5A9.5 9.5 0 010 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 019.5 19H19v19H9.5A9.5 9.5 0 010 28.5z"/></svg>
+              <span>Figma</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <img src="pics/canva.png" alt="Canva" />
+              <span>Canva</span>
+            </div>
+
+            <div class="skill-icon-item">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#4285f4" d="M124.8 64c0-4-.4-7.9-1-11.6H64v22h34.1c-1.5 8-6 14.8-12.8 19.3v15.9H102c11-10.1 17.8-25.1 17.8-43.4z"/><path fill="#34a853" d="M64 128c17.1 0 31.4-5.7 41.9-15.4L89.2 96.7c-5.7 3.8-13 6-25.2 6-19.4 0-35.8-13.1-41.7-30.7H4.6V88C15 107.9 37.9 128 64 128z"/><path fill="#fbbc05" d="M22.3 72c-1.5-4.4-2.3-9.1-2.3-14s.8-9.6 2.3-14V28H4.6A64 64 0 000 64c0 10.3 2.5 20 6.9 28.6z"/><path fill="#ea4335" d="M64 25.5c10.9 0 20.7 3.7 28.4 11.1L106 23C95.5 13.3 81.2 8 64 8 37.9 8 15 28.1 4.6 48L22.3 64C28.2 46.6 44.6 25.5 64 25.5z"/></svg>
+              <span>Google Workspace</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-bullet"></span>Soft Skills
+          </h3>
+          <div class="soft-skill-tags">
+            <span class="soft-tag">Communication</span>
+            <span class="soft-tag">Teamwork</span>
+            <span class="soft-tag">Problem Solving</span>
+            <span class="soft-tag">Time Management</span>
+            <span class="soft-tag">Adaptability</span>
+            <span class="soft-tag">Attention to Detail</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <p>© <span id="footer-year"></span> Alyssa Danielle L. Teofilo · Built with ❤️</p>
+  </footer>
+
+  <!-- ── Certificate Lightbox Modal ── -->
+  <div id="cert-lightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <div class="cert-lightbox-inner">
+      <div class="cert-lightbox-header">
+        <span id="cert-lightbox-title" class="cert-lightbox-title"></span>
+        <button id="cert-lightbox-close" class="cert-lightbox-close" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <img id="cert-lightbox-img" class="cert-lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- ── Project Gallery Lightbox Modal ── -->
+  <div id="project-lightbox" class="project-lightbox" role="dialog" aria-modal="true" aria-label="Project image preview">
+    <div class="project-lightbox-inner">
+      <div class="project-lightbox-header">
+        <span id="project-lightbox-title" class="project-lightbox-title"></span>
+        <button id="project-lightbox-close" class="project-lightbox-close" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="project-lightbox-content">
+        <button id="project-lightbox-prev" class="project-lightbox-nav-btn prev" aria-label="Previous image">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <img id="project-lightbox-img" class="project-lightbox-img" src="" alt="" />
+        <button id="project-lightbox-next" class="project-lightbox-nav-btn next" aria-label="Next image">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="project-lightbox-footer">
+        <span id="project-lightbox-counter" class="project-lightbox-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ── Tab click to scroll ─────────────────────────────────────────
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panels  = document.querySelectorAll('.tab-panel');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = btn.dataset.target;
+        const panel = document.getElementById('section-' + target);
+        if (panel) {
+          panel.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ── Skill bar animation ───────────────────────────────────────
+    let barsAnimated = false;
+    function animateSkillBars() {
+      if (barsAnimated) return;
+      barsAnimated = true;
+      document.querySelectorAll('.skill-bar-fill').forEach((bar, i) => {
+        setTimeout(() => {
+          bar.style.width = bar.style.getPropertyValue('--w') || getComputedStyle(bar).getPropertyValue('--w');
+          bar.classList.add('animate');
+        }, i * 120);
+      });
+    }
+
+    // ── Scrollspy & Bottom Detection ────────────────────────────────
+    function updateActiveTab() {
+      // Check if scroll is near bottom
+      const isAtBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80;
+      
+      if (isAtBottom && tabBtns.length > 0) {
+        // Activate last tab
+        const lastBtn = tabBtns[tabBtns.length - 1];
+        tabBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+        lastBtn.classList.add('active');
+        lastBtn.setAttribute('aria-selected', 'true');
+        return;
+      }
+
+      // Find current active section
+      let currentActiveId = '';
+      const scrollPosition = window.scrollY + 120; // offset for navbar height + buffer
+
+      panels.forEach(panel => {
+        const top = panel.offsetTop;
+        const height = panel.offsetHeight;
+        if (scrollPosition >= top && scrollPosition < top + height) {
+          currentActiveId = panel.id.replace('section-', '');
+        }
+      });
+
+      // Special case: if we scrolled above the first section
+      if (!currentActiveId && panels.length > 0) {
+        currentActiveId = panels[0].id.replace('section-', '');
+      }
+
+      if (currentActiveId) {
+        tabBtns.forEach(btn => {
+          if (btn.dataset.target === currentActiveId) {
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+          } else {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-selected', 'false');
+          }
+        });
+
+        // Trigger skill bars animation if we are at skills section
+        if (currentActiveId === 'skills') {
+          animateSkillBars();
+        }
+      }
+    }
+
+    window.addEventListener('scroll', updateActiveTab);
+    window.addEventListener('resize', updateActiveTab);
+    
+    // Trigger once on load
+    updateActiveTab();
+
+    // IntersectionObserver to animate skill bars when the section enters viewport
+    const skillsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateSkillBars();
+          skillsObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    const skillsSection = document.getElementById('section-skills');
+    if (skillsSection) {
+      skillsObserver.observe(skillsSection);
+    }
+
+    // ── Tooltip popup copy-to-clipboard functionality ────────────────
+    const tooltips = document.querySelectorAll('.tooltip-container');
+    tooltips.forEach(container => {
+      const button = container.querySelector('.icon-link');
+      const subText = container.querySelector('.tooltip-sub');
+      const value = button.getAttribute('data-value');
+
+      button.addEventListener('click', (e) => {
+        e.stopPropagation();
+
+        // Close other tooltips
+        tooltips.forEach(c => {
+          if (c !== container) {
+            c.classList.remove('active');
+            c.querySelector('.tooltip-sub').textContent = 'Click to copy';
+          }
+        });
+
+        // Toggle active status
+        const isActive = container.classList.toggle('active');
+
+        if (isActive) {
+          navigator.clipboard.writeText(value).then(() => {
+            subText.textContent = 'Copied!';
+            // Hide after 2.5 seconds
+            setTimeout(() => {
+              container.classList.remove('active');
+              setTimeout(() => {
+                subText.textContent = 'Click to copy';
+              }, 200);
+            }, 2500);
+          }).catch(err => {
+            console.error('Could not copy: ', err);
+            subText.textContent = 'Failed to copy';
+          });
+        } else {
+          subText.textContent = 'Click to copy';
+        }
+      });
+    });
+
+    window.addEventListener('click', () => {
+      tooltips.forEach(container => {
+        container.classList.remove('active');
+        setTimeout(() => {
+          container.querySelector('.tooltip-sub').textContent = 'Click to copy';
+        }, 200);
+      });
+    });
+
+    // ── Footer year ───────────────────────────────────────────────
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // ── Certificate Lightbox ──────────────────────────────────────
+    const lightbox       = document.getElementById('cert-lightbox');
+    const lightboxImg    = document.getElementById('cert-lightbox-img');
+    const lightboxTitle  = document.getElementById('cert-lightbox-title');
+    const lightboxClose  = document.getElementById('cert-lightbox-close');
+
+    document.querySelectorAll('.cert-link').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        const imgSrc = btn.dataset.certImg;
+        const title  = btn.dataset.certTitle;
+        lightboxImg.src = imgSrc;
+        lightboxImg.alt = title;
+        lightboxTitle.textContent = title;
+        lightbox.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => { lightboxImg.src = ''; }, 300);
+    }
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // ── Project Gallery Lightbox ──────────────────────────────────
+    const projLightbox = document.getElementById('project-lightbox');
+    const projLightboxImg = document.getElementById('project-lightbox-img');
+    const projLightboxTitle = document.getElementById('project-lightbox-title');
+    const projLightboxCounter = document.getElementById('project-lightbox-counter');
+    const projLightboxClose = document.getElementById('project-lightbox-close');
+    const projLightboxPrev = document.getElementById('project-lightbox-prev');
+    const projLightboxNext = document.getElementById('project-lightbox-next');
+
+    let currentProjImages = [];
+    let currentProjIndex = 0;
+
+    function openProjectLightbox(imagesList, startIndex, titleText) {
+      currentProjImages = imagesList.map(img => img.src);
+      currentProjIndex = startIndex;
+      
+      projLightboxTitle.textContent = titleText;
+      updateProjLightbox();
+      
+      projLightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function updateProjLightbox() {
+      if (currentProjImages.length === 0) return;
+      projLightboxImg.src = currentProjImages[currentProjIndex];
+      projLightboxImg.alt = projLightboxTitle.textContent;
+      
+      projLightboxCounter.textContent = `${currentProjIndex + 1} of ${currentProjImages.length}`;
+      
+      if (currentProjImages.length <= 1) {
+        projLightboxPrev.style.display = 'none';
+        projLightboxNext.style.display = 'none';
+      } else {
+        projLightboxPrev.style.display = 'flex';
+        projLightboxNext.style.display = 'flex';
+      }
+    }
+
+    function closeProjLightbox() {
+      projLightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => { projLightboxImg.src = ''; }, 300);
+    }
+
+    function shiftProjLightbox(offset) {
+      if (currentProjImages.length === 0) return;
+      currentProjIndex = (currentProjIndex + offset + currentProjImages.length) % currentProjImages.length;
+      updateProjLightbox();
+    }
+
+    projLightboxClose.addEventListener('click', closeProjLightbox);
+    projLightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); shiftProjLightbox(-1); });
+    projLightboxNext.addEventListener('click', (e) => { e.stopPropagation(); shiftProjLightbox(1); });
+    
+    projLightbox.addEventListener('click', e => {
+      if (e.target === projLightbox || e.target.classList.contains('project-lightbox-content')) {
+        closeProjLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', e => {
+      if (!projLightbox.classList.contains('active')) return;
+      if (e.key === 'Escape') closeProjLightbox();
+      if (e.key === 'ArrowLeft') shiftProjLightbox(-1);
+      if (e.key === 'ArrowRight') shiftProjLightbox(1);
+    });
+
+    // ── Portfolio Slider Controller ──────────────────────────────
+    document.querySelectorAll('.portfolio-slider').forEach(slider => {
+      const slidesContainer = slider.querySelector('.portfolio-slides');
+      const prevBtn = slider.querySelector('.prev-btn');
+      const nextBtn = slider.querySelector('.next-btn');
+      const dotsContainer = slider.querySelector('.slider-dots');
+      const placeholder = slider.querySelector('.portfolio-img-placeholder');
+      
+      let currentIndex = 0;
+      let images = Array.from(slidesContainer.querySelectorAll('img'));
+      let validImages = [];
+
+      function updateSlider() {
+        if (validImages.length === 0) {
+          if (placeholder) placeholder.style.display = 'flex';
+          if (prevBtn) prevBtn.style.display = 'none';
+          if (nextBtn) nextBtn.style.display = 'none';
+          if (dotsContainer) dotsContainer.style.display = 'none';
+          slidesContainer.style.display = 'none';
+          return;
+        }
+
+        if (placeholder) placeholder.style.display = 'none';
+        slidesContainer.style.display = 'flex';
+
+        validImages.forEach(img => {
+          img.style.display = 'block';
+        });
+
+        if (validImages.length <= 1) {
+          if (prevBtn) prevBtn.style.display = 'none';
+          if (nextBtn) nextBtn.style.display = 'none';
+          if (dotsContainer) dotsContainer.style.display = 'none';
+          return;
+        }
+
+        if (prevBtn) prevBtn.style.display = 'flex';
+        if (nextBtn) nextBtn.style.display = 'flex';
+        if (dotsContainer) dotsContainer.style.display = 'flex';
+
+        // Render Dots
+        dotsContainer.innerHTML = '';
+        validImages.forEach((_, i) => {
+          const dot = document.createElement('span');
+          dot.classList.add('slider-dot');
+          if (i === currentIndex) dot.classList.add('active');
+          dot.addEventListener('click', () => {
+            currentIndex = i;
+            goToSlide(currentIndex);
+          });
+          dotsContainer.appendChild(dot);
+        });
+
+        goToSlide(currentIndex);
+      }
+
+      function goToSlide(index) {
+        if (index < 0) index = validImages.length - 1;
+        if (index >= validImages.length) index = 0;
+        currentIndex = index;
+        slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+        
+        slider.querySelectorAll('.slider-dot').forEach((dot, i) => {
+          dot.classList.toggle('active', i === currentIndex);
+        });
+      }
+
+      let checkedCount = 0;
+      
+      if (images.length === 0) {
+        updateSlider();
+      } else {
+        images.forEach(img => {
+          const handleImageLoadStatus = (isValid) => {
+            checkedCount++;
+            if (isValid) {
+              validImages.push(img);
+            } else {
+              img.style.display = 'none';
+              img.remove();
+            }
+            if (checkedCount === images.length) {
+              const allCurrentImages = Array.from(slidesContainer.querySelectorAll('img'));
+              validImages.sort((a, b) => allCurrentImages.indexOf(a) - allCurrentImages.indexOf(b));
+              updateSlider();
+            }
+          };
+
+          if (img.complete) {
+            handleImageLoadStatus(img.naturalWidth > 0);
+          } else {
+            img.addEventListener('load', () => handleImageLoadStatus(true));
+            img.addEventListener('error', () => handleImageLoadStatus(false));
+          }
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          goToSlide(currentIndex - 1);
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          goToSlide(currentIndex + 1);
+        });
+      }
+
+      // Add click handler to zoom project image into fullscreen gallery lightbox
+      if (slidesContainer) {
+        slidesContainer.style.cursor = 'zoom-in';
+        slidesContainer.addEventListener('click', (e) => {
+          if (e.target.closest('.slider-btn') || e.target.closest('.slider-dots')) return;
+          if (validImages.length > 0) {
+            const projectCard = slider.closest('.portfolio-card');
+            const projectTitle = projectCard.querySelector('.portfolio-title').textContent;
+            openProjectLightbox(validImages, currentIndex, projectTitle);
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
